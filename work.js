@@ -1,12 +1,10 @@
 const steam="https://store.steampowered.com/app/879050/Drakkar_Crew/";
-const shot=key=>"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_"+key+".1920x1080.jpg?t=1791788868";
-const viking=[shot("43ed3f4c339fb53b434b15a2e4d498c5b241ff1c"),shot("a540ac93a664cbeb444324b1641a7f5f6e87ed27"),shot("cd9632e611aedf67dc90dc04cd552d0c44fc083a"),shot("7e1dbec4aadc0a84a68a18653e6d37eabbce0584")];
 const games=[
 { id:"spear",
   title:"Spear It!",
   engine:"Roblox",
   type:"Multiplayer spearfishing",
-  cover:"spear",
+  cover:"gallery/sp-004",
   time:"0:15",
   poster:"aim",
   studio:"Independent",
@@ -14,7 +12,15 @@ const games=[
   pitch:"Track a fish, line up the harpoon and time the shot to land a new catch.",
   summary:"A multiplayer spearfishing game where a catch takes two skills. Track a moving fish, then time the strike. Each new species fills a page in the diver’s collection.",
   work:["Built the harpoon in Luau, from aiming and the timing window to server-side catch checks. I tied rope motion, recoil, bubbles and sound to each shot.","Built the catch cards, collection UI and first-dive tutorial. Players learn to aim at a moving target, manage their air supply and bring a catch to the surface."],
-  shots:[["video","Gameplay test · Aiming, timing and landing a catch"],["caught","Gameplay · A newly caught species"],["aim","Gameplay · Tracking a target near the seabed"],["spear","Key art · Spearfishing"],["voyage","Key art · A hammerhead encounter"]],
+  shots:[
+    ["video","Gameplay test · Aiming, timing and landing a catch"],
+    ["caught","Gameplay · A newly caught species"],
+    ["aim","Gameplay · Tracking a target near the seabed"],
+    ["gallery/sp-006","Promotional art · Glowing constellations"],
+    ["gallery/sp-005","Promotional art · Island outpost at sunset"],
+    ["gallery/sp-009","Promotional art · Storm at the lighthouse"],
+    ["gallery/sp-002","Promotional art · Diving into dark waters"]
+  ],
   notes:[["A living reef","I built a server simulation for 1,900 fish. Each client receives only nearby positions eight times per second and smooths the movement between updates."],["Underwater world","I reused the marine art I made for Explore and Grow an Ocean, then built a new game around hunting. I animated the spear, tuned the camera and reused particle emitters across shots."],["Player analytics","I tracked first dives, entry into each zone and the steps from a shop prompt to a completed purchase. I built daily summaries to see where new players stopped progressing."]] },
 { id:"chickens",
   title:"Chickens vs Anime!",
@@ -28,13 +34,31 @@ const games=[
   pitch:"Hatch chickens, train a squad and take on bosses or other players in the arena.",
   summary:"Hatch chickens, train a squad and choose its weapons before facing bosses across eight worlds. Players can challenge each other in duels or join forces against a giant.",
   work:["Built squad AI, melee and ranged attacks, equipment, PvP duels and the upgrade UI. I used Python simulations to check fight duration and win rates across 120 stages.","Designed a co-op Titan fight with a shared health bar. Players dodge marked impact zones while their squads keep attacking."],
-  shots:[["video","Trailer with sound · Boss battle and hatching a new squad"],["boss","Gameplay · A chicken attacking a boss"],["hen","Gameplay · Returning to the coop"],["flock","3D development · Chicken designs"],["chickens","Key art · The squad faces a challenger"]],
+  shots:[
+    ["video","Trailer with sound · Boss battle and hatching a new squad"],
+    ["boss","Gameplay · A chicken attacking a boss"],
+    ["hen","Gameplay · Returning to the coop"],
+    ["flock","3D development · Chicken designs"],
+    ["gallery/ch-007","Promotional art · Showdown on the frozen bridge"],
+    ["gallery/ch-001","Promotional art · Breaking through the castle wall"],
+    ["gallery/ch-003","Promotional art · Eight worlds to conquer"],
+    ["gallery/ch-006","Promotional art · Collecting helmets for the squad"],
+    ["gallery/ch-064","Promotional art · Power training"],
+    ["gallery/ch-002","Promotional art · From the first day to day thirty"],
+    ["gallery/ch-093","Promotional art · Defending the tower"],
+    ["gallery/ch-182","Promotional art · A giant enters the arena"],
+    ["gallery/ch-218","Promotional art · An ambush at the tree stump"],
+    ["gallery/ch-227","Promotional art · Rival armies"],
+    ["gallery/ch-355","Promotional art · A new challenger"],
+    ["gallery/ch-392","Promotional art · The last arrow"],
+    ["gallery/ch-398","Promotional art · A rematch in the arena"]
+  ],
   notes:[["Combat & feedback","I modeled chicken variants in Blender, animated attacks and added weapon effects, music and hit sounds. I pooled sound sources and limited overlapping cues during crowded fights."],["Purchases","I integrated 44 game passes and 46 Developer Products, including permanent gear and instant hatching. I saved purchase receipts and rewards together to prevent duplicate grants on retries."],["Live operations","I built the event portal, synchronized the boss fight for players joining mid-battle and checked hits on the server. I also tracked onboarding, stage progress and purchases."]] },
 { id:"kick",
   title:"Kick and Steal an Egg!",
   engine:"Roblox",
   type:"Multiplayer action",
-  cover:"kick",
+  cover:"gallery/ke-060",
   time:"0:12",
   poster:"mantle",
   studio:"Independent",
@@ -42,20 +66,41 @@ const games=[
   pitch:"Kick a guardian aside and race home with its egg before another player steals it.",
   summary:"Kick a guardian out of the way, grab its egg and race home. Another player can knock it out of your hands before you reach safety. Hatch the egg or fuse pets to earn more on your next run.",
   work:["Built server checks for kicks, knockback, ragdoll physics and egg ownership. I also implemented theft alerts, safe zones and the handoff when an egg changes hands.","Built pet growth, fusion, offline income and rebirths. I connected the upgrade screens to the player’s saved collection and economy."],
-  shots:[["video","Development tests · Wings at rest and in motion, then the egg-opening UI"],["eggs","UI preview · Opening three eggs"],["wings","3D development · Wing designs"],["arena","Promotional art · Kick distance"],["kick","Promotional art · A guardian encounter"]],
+  shots:[
+    ["video","Development tests · Wings at rest and in motion, then the egg-opening UI"],
+    ["eggs","UI preview · Opening three eggs"],
+    ["wings","3D development · Wing designs"],
+    ["gallery/ke-002","Promotional art · A strike at the bowling alley"],
+    ["gallery/ke-001","Promotional art · Thirteen worlds"],
+    ["gallery/ke-011","Promotional art · A guardian under the full moon"],
+    ["gallery/ke-034","Promotional art · A fiery encounter"],
+    ["gallery/ke-035","Promotional art · Steal, wait and hatch"],
+    ["gallery/ke-053","Promotional art · Facing the guardians"],
+    ["gallery/ke-004","Promotional art · Pet evolution"],
+    ["gallery/ke-077","Promotional art · A clash of fire and ice"]
+  ],
   notes:[["Dragonfall event","I synchronized the event schedule across servers. A dragon crashes into the course, drops eggs as it runs and flies away. I timed the music and visual cues to its arrival."],["Art, sound & UI","I modeled wings, built movement trails and automated inventory icon rendering in Blender. I implemented the hatchery UI, ambient audio and sounds for kicks, rewards and menus."],["Roblox economy","I connected game passes, repeat purchases and gifts to the shop. The server checks ownership and grants the correct reward, including eggs and progression boosts."]] },
 { id:"ocean",
   title:"Explore and Grow an Ocean",
   engine:"Roblox",
   type:"Idle ecosystem",
-  cover:"ocean",
+  cover:"gallery/oc-020",
   time:"0:28",
   poster:"shark",
   studio:"Independent",
   pitch:"Grow an underwater ecosystem where each new species helps unlock the next.",
   summary:"An idle ecosystem that players can dive into. Start with a handful of creatures, reinvest what they produce and unlock new species. Below the surface, hunt for treasure and join other divers in world events.",
   work:["Designed a progression tree with 154 species across 19 branches. I calculated production by species so the economy could grow without updating every creature separately.","Built the dive controls, oxygen system, quests and inventory. I designed the interface that connects the species tree to the underwater world."],
-  shots:[["video","Trailer with sound · From the reef to the deep ocean"],["fish","Gameplay · Reef exploration"],["shark","Gameplay · A school of sharks"],["islands","Environment art · Island hub"],["reef","Key art · Manta ray and diver"]],
+  shots:[
+    ["video","Trailer with sound · From the reef to the deep ocean"],
+    ["fish","Gameplay · Reef exploration"],
+    ["shark","Gameplay · A school of sharks"],
+    ["gallery/oc-065","Promotional art · A close encounter with the Leviathan"],
+    ["gallery/oc-073","Promotional art · Exploring a sunken ship"],
+    ["gallery/oc-148","Promotional art · Red crystals in the depths"],
+    ["gallery/oc-261","Promotional art · The reef treasure chest"],
+    ["gallery/oc-464","Promotional art · Explore and Grow an Ocean"]
+  ],
   notes:[["World & performance","I made marine models, populated habitats and integrated underwater effects and sound cues. I switched off distant lights and particles until the camera moved closer."],["Live events & admin tools","I used MessagingService to give hosts a single panel for “Admin Abuse” events across servers. They can announce a countdown, start a Leviathan hunt or grant a timed boost."],["Progression & purchases","I implemented daily rewards, a season pass, game passes and consumable Developer Products. I connected shop prompts to ownership checks, purchase handling and persistent player data."]] },
 { id:"camp",
   title:"Run a Camp",
@@ -87,15 +132,32 @@ const games=[
   title:"Drakkar Crew",
   engine:"Unity",
   type:"Action RPG",
-  cover:viking[0],
+  cover:"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/76d9d70a4d74d62ac468fda576beebb020fcac69/header_2x.jpg?t=1791788868",
   studio:"SiBear Games",
   url:"https://store.steampowered.com/app/879050/Drakkar_Crew/",
   pitch:"Recruit a Viking crew, sail the North Sea and fight alongside your warriors.",
   summary:"A Viking action RPG from SiBear Games. Recruit a crew, sail between settlements and fight alongside your warriors. Between raids, trade supplies and equip the crew for the next landing.",
   work:["Built a database editor inside Unity so designers could edit linked tables, icons and graphs, import articy:draft content and move data to and from CSV.","Implemented the inventory, shops, game saves and event system in C#. I also animated characters, interactive objects and UI elements."],
-  shots:[["video","Official trailer · SiBear Games"],[viking[0],"Official Steam screenshot · Drakkar Crew"],[viking[1],"Official Steam screenshot · Drakkar Crew"],[viking[2],"Official Steam screenshot · Drakkar Crew"],[viking[3],"Official Steam screenshot · Drakkar Crew"]],
+  shots:[
+    ["video","Official trailer · SiBear Games"],
+    ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_43ed3f4c339fb53b434b15a2e4d498c5b241ff1c.1920x1080.jpg?t=1791788868","Steam screenshot · Combat on deck"],
+    ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_b5b3f6cee2fb7a8b62028b5e62a3efe866701b66.1920x1080.jpg?t=1791788868","Steam screenshot · Melee combat in the arena"],
+    ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_b66b9702a361f70e0b3818a715815763edd372e5.1920x1080.jpg?t=1791788868","Steam screenshot · Battle in the snow"],
+    ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_3a0ef5005bf22d746a72d0d9e14efcc865f51199.1920x1080.jpg?t=1791788868","Steam screenshot · Recruiting a warrior"],
+    ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_38e2cd473ba1a7e1651dcc9f8b09f93625ef0b9c.1920x1080.jpg?t=1791788868","Steam screenshot · Dialogue in a settlement"],
+    ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_7e1dbec4aadc0a84a68a18653e6d37eabbce0584.1920x1080.jpg?t=1791788868","Steam screenshot · Inventory and item details"],
+    ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_5203c08af3e14c639fc13cf69694b35d71909f6f.1920x1080.jpg?t=1791788868","Steam screenshot · World map"],
+    ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_ef12ced7defabd0795cee7bad9268cc6b797e4dc.1920x1080.jpg?t=1791788868","Steam screenshot · An ambush in the forest"],
+    ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_49450a2b2bc03353ddbd16e7f476318b9f6c2023.1920x1080.jpg?t=1791788868","Steam screenshot · A voyage across the North Sea"],
+    ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_257d248bcf53db78074c21b42d339f98f69c5d57.1920x1080.jpg?t=1791788868","Steam screenshot · Skills and abilities"],
+    ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_00e97822031d9c70a3486fbbc8d481a710a5b7e5.1920x1080.jpg?t=1791788868","Steam screenshot · Equipping a warrior"],
+    ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_adea39471c1635c66c3f4962bf6edd2b67999916.1920x1080.jpg?t=1791788868","Steam screenshot · Navigating icy waters"],
+    ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_a540ac93a664cbeb444324b1641a7f5f6e87ed27.1920x1080.jpg?t=1791788868","Steam screenshot · Managing the crew"],
+    ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_5b2f53a11735e5fe72bd617c6aae5dacac65b2a4.1920x1080.jpg?t=1791788868","Steam screenshot · Squad selection"],
+    ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_f8a64985d392d4d3730afcbe9bff6bcede8bc862.1920x1080.jpg?t=1791788868","Steam screenshot · A sea monster attacks"]
+  ],
   time:"1:00",
-  poster:viking[0],
+  poster:"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/879050/ss_43ed3f4c339fb53b434b15a2e4d498c5b241ff1c.1920x1080.jpg?t=1791788868",
   notes:[["Controller support","I built a radial quick menu, keyboard and gamepad navigation, focus handling and control hints that change with the input device."],["Dialogue & portraits","I built the subtitle system, character previews for NPC dialogue and a tool to capture portraits of the hero and crew."],["Localization tools","I added language switching and navigation history to the editor. I also wrote a utility to find and remove unused localization records."]] },
 { id:"plague",
   title:"Last Asylum: Plague",
@@ -112,14 +174,16 @@ const album=ic('<g fill="none" stroke="currentColor" stroke-width="2"><rect x="3
 const zoomSvg=ic('<path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',21);
 const clock='<svg viewBox="0 0 44 48" width="80" height="80" shape-rendering="crispEdges" fill="#bdff60" aria-hidden="true"><path d="M6 0h32v4H6zM6 44h32v4H6zM9 4h4v12H9zm22 0h4v12h-4zM9 32h4v12H9zm22 0h4v12h-4zM13 16h4v4h-4zm14 0h4v4h-4zM17 20h10v8H17zm-4 8h4v4h-4zm14 0h4v4h-4z" opacity=".8"/><path d="M13 12h18v4H13zm4 4h10v4H17zm3 12h4v4h-4zm-3 8h10v4H17zm-4 4h18v4H13z"/><path d="M0 17h4v4H0zm40 11h4v4h-4z" opacity=".45"/></svg>';
 const src=key=>key.startsWith('https:')?key:'media/'+key+'.webp';
+const preview=key=>key.startsWith('gallery/')?src(key+'-sm'):src(key).replace('.1920x1080.jpg','.600x338.jpg');
+const arrow=dir=>ic('<path d="'+(dir<0?'M15 5l-7 7 7 7':'M9 5l7 7-7 7')+'" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>');
 const logo=g=>g.engine==='Roblox'?roblox:unity;
 const studioTag=g=>g.studio==='In development'?'<span class="tag">In development</span>':'';
 const badges=g=>`<span class="engine">${logo(g)}${g.engine}</span>`;
 const projID=id=>games.find(g=>g.id===id && g.shots);
 projects.innerHTML=games.map(g=>{
  if(!g.shots)return `<article class="tile" data-engine="${g.engine}"><div class="cover clock">${badges(g)}${clock}</div><h3>${g.title}</h3>${studioTag(g)}</article>`;
- return `<a class="tile" data-engine="${g.engine}" href="#${g.id}" aria-label="View ${g.title} project">
- <div class="cover"><img src="${src(g.cover)}" loading="lazy" width="640" height="360" alt="">${badges(g)}<span class="watch">${g.time?play+g.time:album+' Gallery'}</span></div>
+ return `<a class="tile galleryTile" data-engine="${g.engine}" href="#${g.id}" aria-label="View ${g.title} project">
+ <div class="cover"><img src="${src(g.cover)}" loading="lazy" width="640" height="360" alt=""></div><div class="tileMeta">${badges(g)}<span class="watch">${g.time?play+g.time:album+' Gallery'}</span></div>
  <h3>${g.title}</h3>${studioTag(g)}<p>${g.pitch}</p></a>`
 }).join('');
 document.querySelectorAll('[data-filter]').forEach(btn=>btn.addEventListener('click',()=>{
@@ -152,7 +216,7 @@ function stopMedia(){
 }
 async function steamPlayer(target){
  const v=document.createElement('video');
- v.controls=true;v.playsInline=true;v.preload='metadata';v.poster=viking[0];
+ v.controls=true;v.playsInline=true;v.preload='metadata';v.poster=projID('drakkar').poster;
  v.setAttribute('aria-label','Drakkar Crew official trailer from SiBear Games');
  target.replaceChildren(v);
  const active=()=>!v.cancelled&&v.parentNode===target;
@@ -191,6 +255,7 @@ function makePlayer(target,name,poster,alt,auto){
  if(auto)v.play().catch(()=>{});
 }
 function showReel(){
+ details.onkeydown=null;
  viewer.className='reel';
  kind.innerHTML='<h2 id="caseTitle">Iuliia Golub · Gameplay showreel</h2>';
  details.innerHTML=`<div class="stage"></div><div class="modalFoot"><p class="reelBio">Roblox &amp; Unity · Gameplay, prototypes and UI tests · No audio</p><a class="still" href="media/showreel.mp4?v=projects3" download="Iuliia_Golub_Showreel.mp4">Download MP4</a></div>`;
@@ -201,9 +266,14 @@ function gallery(g){
  kind.innerHTML=`<div class="category">${logo(g)}${g.engine} · ${g.studio}</div>`;
  details.innerHTML=`<article class="case">
  <div class="mediaBox">
- <figure><div class="stage"></div><figcaption aria-live="polite"></figcaption></figure>
+ <figure><div class="stage"></div><div class="mediaNav">
+ <figcaption aria-live="polite"></figcaption>
+ <button type="button" data-move="-1" title="Previous" aria-label="Previous item">${arrow(-1)}</button>
+ <output aria-live="off"></output>
+ <button type="button" data-move="1" title="Next" aria-label="Next item">${arrow(1)}</button>
+ </div></figure>
  <div class="thumbs" role="group" aria-label="Project media">
- ${g.shots.map(([key,caption],i)=>`<button type="button" data-position="${i}" title="${caption}" aria-label="${key==='video'?'Play video: ':''}${caption}"><img src="${src(key==='video'?g.poster:key)}" alt="">${key==='video'?play:''}</button>`).join('')}
+ ${g.shots.map(([key,caption],i)=>`<button type="button" data-position="${i}" title="${caption}" aria-label="${key==='video'?'Play video: ':''}${caption}"><img loading="lazy" decoding="async" src="${key==='video'?src(g.poster):preview(key)}" alt="">${key==='video'?play:''}</button>`).join('')}
  </div>${g.id==='drakkar'?'<small class="credit">Trailer and screenshots from the <a href="'+steam+'" target="_blank" rel="noopener noreferrer">official Steam store page</a> · SiBear Games</small>':''}</div>
  <div class="caseText"><h2 id="caseTitle">${g.title}</h2><p>${g.summary}</p>
  <h3>What I built</h3><ul>${g.work.map(x=>'<li>'+x+'</li>').join('')}</ul>
@@ -213,7 +283,34 @@ function gallery(g){
  </section>
  </article>`;
  const stage=details.querySelector('.stage'),buttons=Array.from(details.querySelectorAll('[data-position]'));
+ const strip=details.querySelector('.thumbs'),counter=details.querySelector('output');
+ let current=0,originTouch=null;
+ function formatCounter(){
+  const full=viewer.classList.contains('wide');
+  counter.textContent=(current+(full?0:1))+' / '+(buttons.length-(full?1:0));
+ }
+ function reveal(){
+  if(viewer.classList.contains('wide'))return;
+  const el=buttons[current],a=el.getBoundingClientRect(),box=strip.getBoundingClientRect();
+  if(a.left<box.left+4||a.right>box.right-4)strip.scrollLeft+=a.left-box.left-(strip.clientWidth-a.width)/2;
+ }
+ function move(delta){
+  const first=viewer.classList.contains('wide')?1:0,len=buttons.length-first;
+  pick(first+(current-first+delta+len)%len)
+ }
+ details.querySelectorAll('[data-move]').forEach(b=>b.onclick=()=>move(Number(b.dataset.move)));
+ stage.addEventListener('touchstart',e=>{originTouch=e.touches.length===1&&current>0?e.touches[0]:null},{passive:true});
+ stage.addEventListener('touchend',e=>{
+  if(!originTouch||!e.changedTouches.length)return;
+  const dx=e.changedTouches[0].clientX-originTouch.clientX,dy=e.changedTouches[0].clientY-originTouch.clientY;
+  originTouch=null;if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.6)move(dx<0?1:-1)
+ },{passive:true});
+ details.onkeydown=e=>{
+  if(!viewer.open||e.target.closest('video,[data-position]')||e.altKey||e.ctrlKey||e.metaKey)return;
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();move(e.key==='ArrowRight'?1:-1)}
+ };
  function pick(index){
+  current=index;formatCounter();reveal();
   const [key,caption]=g.shots[index];
   stopMedia();buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
   details.querySelector('figcaption').textContent=caption;
@@ -221,14 +318,19 @@ function gallery(g){
   else if(key==='video'){makePlayer(stage,g.id,g.poster,g.title+' · '+caption, true)}
   else{
    stage.innerHTML=`<img src="${src(key)}" alt="${g.title} — ${caption}"><button class="expand" aria-label="Enlarge image" title="Enlarge image">${zoomSvg}</button>`;
-   stage.querySelector('button').onclick=function(){
-    const big=viewer.classList.toggle('wide');
-    this.title=big?'Restore gallery':'Enlarge image';this.setAttribute('aria-label',this.title);viewer.scrollTop=0
+   const expand=stage.querySelector('button');
+   function label(){
+    expand.title=viewer.classList.contains('wide')?'Restore gallery':'Enlarge image';
+    expand.setAttribute('aria-label',expand.title)
+   }
+   label();
+   expand.onclick=function(){
+    viewer.classList.toggle('wide');label();formatCounter();reveal();viewer.scrollTop=0
    };
   }
  }
  buttons.forEach((btn,i)=>{btn.onclick=()=>pick(i);btn.onkeydown=e=>{
-  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const ni=(buttons.length+i+(e.key==='ArrowRight'?1:-1))%buttons.length;buttons[ni].focus();pick(ni)}
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const ni=(buttons.length+i+(e.key==='ArrowRight'?1:-1))%buttons.length;buttons[ni].focus({preventScroll:true});pick(ni)}
  }});
  pick(0);
 }
