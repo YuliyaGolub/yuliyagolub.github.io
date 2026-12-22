@@ -7,21 +7,21 @@ const games=[
  summary:"Dive below the reef to hunt moving fish. The harpoon has a timing window, so even a good aim can turn into a missed catch. Each species fills a slot in your collection.",
  work:["Built a server simulation for 1,900 fish. The server sends nearby positions eight times a second, and the client smooths movement between updates.","Implemented aiming, catch validation, the collection UI and the first-dive tutorial."],
  shots:[["video","Gameplay test · Aiming, timing and landing a catch"],["caught","Gameplay · A newly caught species"],["aim","Gameplay · Tracking a target near the seabed"],["spear","Key art · Spearfishing"],["voyage","Key art · A hammerhead encounter"]]},
-{ id:"chickens",title:"Chickens vs Anime!",engine:"Roblox",type:"Squad battler",cover:"chickens",time:"0:18",poster:"duel",studio:"Independent",url:"https://www.roblox.com/games/71132936492608/Chickens-vs-Anime",
+{ id:"chickens",title:"Chickens vs Anime!",engine:"Roblox",type:"Squad battler",cover:"chickens",time:"0:21",poster:"duel",studio:"Independent",url:"https://www.roblox.com/games/71132936492608/Chickens-vs-Anime",
  pitch:"Hatch chickens, train a squad and take on bosses or other players in the arena.",
  summary:"Every chick you hatch can join your fighting squad. Pick a lineup, upgrade the team and fight through eight worlds, or test your build in a duel.",
  work:["Built the hatchery, squad AI, boss encounters, PvP combat and upgrade UI.","Wrote Python simulations to check fight length and win rates across 120 stages. Modeled chicken variants and made combat effects."],
- shots:[["video","Gameplay · From the coop to an arena duel"],["boss","Gameplay · A chicken attacking a boss"],["hen","Gameplay · Returning to the coop"],["flock","3D development · Chicken designs"],["chickens","Key art · The squad faces a challenger"]]},
+ shots:[["video","Trailer with sound · Boss battle and hatching a new squad"],["boss","Gameplay · A chicken attacking a boss"],["hen","Gameplay · Returning to the coop"],["flock","3D development · Chicken designs"],["chickens","Key art · The squad faces a challenger"]]},
 { id:"kick",title:"Kick and Steal an Egg!",engine:"Roblox",type:"Multiplayer action",cover:"kick",time:"0:12",poster:"mantle",studio:"Independent",url:"https://www.roblox.com/games/71042987886872/Kick-and-Steal-an-Egg",
  pitch:"Kick a guardian aside and race home with its egg before another player steals it.",
  summary:"A stolen egg is only yours once you get it home. Rival players can knock it loose on the way. Hatch pets, fuse them and invest their earnings in speed and stronger kicks.",
  work:["Wrote server checks for kicks, ragdoll knockback and egg transfers between players.","Built hatching, fusion and offline earnings. Created wing models, movement effects and a Blender workflow for inventory icons."],
  shots:[["video","Development tests · Wings at rest and in motion, then the egg-opening UI"],["eggs","UI preview · Opening three eggs"],["wings","3D development · Wing designs"],["arena","Promotional art · Kick distance"],["kick","Promotional art · A guardian encounter"]]},
-{ id:"ocean",title:"Explore and Grow an Ocean",engine:"Roblox",type:"Idle ecosystem",cover:"ocean",time:"0:15",poster:"shark",studio:"Independent",
+{ id:"ocean",title:"Explore and Grow an Ocean",engine:"Roblox",type:"Idle ecosystem",cover:"ocean",time:"0:28",poster:"shark",studio:"Independent",
  pitch:"Grow an underwater ecosystem where each new species helps unlock the next.",
  summary:"Start with a small population and reinvest its production in new species. Dive through the habitats you grow and unlock 19 branches of the ecosystem.",
  work:["Designed the progression tree for 154 species and calculated production by species so growing populations stayed manageable.","Built discovery, upgrades, the player interface and underwater environments. The art carried over to Spear It!, which has a separate fishing loop."],
- shots:[["video","Gameplay test · Diving through a growing population"],["fish","Gameplay · Reef exploration"],["shark","Gameplay · A school of sharks"],["islands","Environment art · Island hub"],["reef","Key art · Manta ray and diver"]]},
+ shots:[["video","Trailer with sound · From the reef to the deep ocean"],["fish","Gameplay · Reef exploration"],["shark","Gameplay · A school of sharks"],["islands","Environment art · Island hub"],["reef","Key art · Manta ray and diver"]]},
 { id:"camp",title:"Run a Camp",engine:"Roblox",type:"First-person management",cover:"camp",time:"0:22",poster:"camp",studio:"In development",
  pitch:"Prepare a campsite by hand, welcome guests and get each pitch ready for the next booking.",
  summary:"Run a campground in first person. Pitch a tent, cut firewood, mow the grass and clean up after visitors. As bookings overlap, hire help to keep the next family from waiting.",
@@ -74,7 +74,8 @@ document.querySelectorAll('[data-filter]').forEach(btn=>btn.addEventListener('cl
 function stopMedia(){viewer.querySelectorAll('video').forEach(v=>{v.pause();v.removeAttribute('src');v.load()})}
 function makePlayer(target,name,poster,alt,auto){
  const v=document.createElement("video");v.controls=true;v.playsInline=true;v.preload="metadata";v.setAttribute("aria-label",alt);v.poster=src(poster);
- v.src='media/'+name+'.mp4';v.addEventListener('error',()=>{if(v.getAttribute('src') && v.parentElement){v.parentElement.innerHTML='<a class="fallback" href="media/'+name+'.mp4">Open video</a>'}});
+ const url='media/'+name+'.mp4'+(['ocean','chickens'].includes(name)?'?v=trailer2':'');
+ v.src=url;v.addEventListener('error',()=>{if(v.getAttribute('src') && v.parentElement){v.parentElement.innerHTML='<a class="fallback" href="'+url+'">Open video</a>'}});
  target.replaceChildren(v);
  if(auto)v.play().catch(()=>{});
 }
